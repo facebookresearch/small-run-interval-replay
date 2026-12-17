@@ -1,0 +1,63 @@
+{
+  "held_out_ladder_2d": {
+    "all": {
+      "ci95": 6,
+      "n": 63,
+      "pi95": 21
+    },
+    "loss=validation": {
+      "ci95": 6,
+      "n": 63,
+      "pi95": 21
+    },
+    "rep=seed-mean": {
+      "ci95": 6,
+      "n": 63,
+      "pi95": 21
+    }
+  },
+  "public_2d": {
+    "all": {
+      "ci95": 378,
+      "n": 1505,
+      "pi95": 1035
+    },
+    "loss=digitised": {
+      "ci95": 99,
+      "n": 359,
+      "pi95": 289
+    },
+    "loss=validation": {
+      "ci95": 279,
+      "n": 1146,
+      "pi95": 746
+    },
+    "rep=seed-mean": {
+      "ci95": 0,
+      "n": 6,
+      "pi95": 0
+    },
+    "rep=single": {
+      "ci95": 378,
+      "n": 1499,
+      "pi95": 1035
+    }
+  },
+  "secondary_corpora_2d": {
+    "all": {
+      "ci95": 651,
+      "n": 1895,
+      "pi95": 1585
+    },
+    "loss=training": {
+      "ci95": 651,
+      "n": 1895,
+      "pi95": 1585
+    },
+    "rep=single": {
+      "ci95": 651,
+      "n": 1895,
+      "pi95": 1585
+    }
+  }
+}
